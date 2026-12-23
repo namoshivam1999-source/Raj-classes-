@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Raj Classes, Deepnagar, Nalanda — quality CBSE coaching for Classes 1 to 10.">
+<meta name="theme-color" content="#102a43">
+<title>Raj Classes | Quality Education for Classes 1–10</title>
+<style>
+:root{--navy:#102a43;--blue:#1769aa;--sky:#eaf4ff;--gold:#f4b942;--ink:#243b53;--muted:#627d98;--white:#fff;--line:#e3edf7;--green:#16835d}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;font-family:Arial,"Noto Sans Devanagari",sans-serif;color:var(--ink);line-height:1.65;background:#fff}a{color:inherit}button,input,textarea,select{font:inherit}
+.topbar{background:#091e30;color:#dce9f5;font-size:13px;padding:7px 20px}.topinner{max-width:1160px;margin:auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 3px 18px #102a4312}.nav{max-width:1160px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none}.logo{height:46px;width:46px;border-radius:12px;background:linear-gradient(135deg,var(--navy),var(--blue));display:grid;place-items:center;color:#fff;font-weight:900;font-size:17px}.brandname{font-size:21px;font-weight:900;line-height:1.1;color:var(--navy);letter-spacing:.4px}.brandname small{display:block;font-size:10px;color:var(--muted);letter-spacing:1.8px;margin-top:5px}
+nav{display:flex;align-items:center;gap:19px}nav a{text-decoration:none;font-size:14px;font-weight:700;color:var(--ink)}nav a:hover{color:var(--blue)}
+.navright{display:flex;align-items:center;gap:9px}.lang{border:1px solid var(--line);background:#fff;padding:9px 11px;border-radius:8px;color:var(--navy);font-weight:800;cursor:pointer}.menu{display:none;border:0;background:var(--sky);padding:9px 12px;border-radius:8px;color:var(--navy);font-size:20px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;text-decoration:none;border:0;border-radius:9px;padding:12px 18px;background:var(--gold);color:#172b3d;font-weight:800;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 18px #0002}.btn.blue{background:var(--blue);color:#fff}.btn.white{background:#fff;color:var(--navy)}.btn.ghost{background:transparent;border:1px solid #ffffff9c;color:#fff}
+.hero{background:radial-gradient(circle at 85% 15%,#3185c9 0,transparent 30%),linear-gradient(120deg,#0b2238,#1769aa);color:#fff;padding:76px 20px 68px;overflow:hidden}.hero-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:1.2fr .8fr;gap:45px;align-items:center}.eyebrow{display:inline-block;border:1px solid #ffffff55;background:#ffffff16;border-radius:30px;padding:6px 13px;font-size:13px;font-weight:700}.hero h1{font-size:clamp(38px,6vw,64px);line-height:1.08;margin:19px 0 16px;letter-spacing:-1.3px}.hero h1 span{color:#ffda80}.hero p{font-size:18px;max-width:630px;color:#e4f1fc;margin:0 0 22px}.hero-actions{display:flex;gap:10px;flex-wrap:wrap}.hero-panel{background:#fff;color:var(--navy);border-radius:20px;padding:28px;box-shadow:0 22px 60px #06182c55;position:relative}.panel-label{font-size:12px;font-weight:900;color:var(--blue);letter-spacing:1.5px;text-transform:uppercase}.hero-panel h2{font-size:28px;margin:7px 0}.hero-panel p{font-size:15px;color:var(--muted);margin:0 0 17px}.panel-row{display:flex;align-items:center;gap:12px;padding:13px 0;border-top:1px solid var(--line)}.panel-icon{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:var(--sky);font-size:20px}.panel-row b{display:block}.panel-row small{color:var(--muted)}
+.stats{max-width:1040px;margin:-1px auto 0;display:grid;grid-template-columns:repeat(3,1fr);background:#fff;box-shadow:0 12px 35px #102a4310;border:1px solid var(--line);border-radius:0 0 16px 16px;overflow:hidden}.stat{text-align:center;padding:20px 12px}.stat+.stat{border-left:1px solid var(--line)}.stat strong{font-size:23px;color:var(--blue);display:block}.stat span{font-size:13px;color:var(--muted);font-weight:700}
+section{padding:76px 20px}.wrap{max-width:1160px;margin:auto}.kicker{font-size:12px;text-transform:uppercase;letter-spacing:1.7px;font-weight:900;color:var(--blue)}h2.section-title{font-size:clamp(28px,4vw,39px);line-height:1.2;color:var(--navy);margin:8px 0 12px}.lead{max-width:760px;color:var(--muted);margin:0}.center{text-align:center}.center .lead{margin:0 auto}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about-art{min-height:320px;border-radius:22px;background:linear-gradient(145deg,#eaf4ff,#d4eaff);display:grid;place-items:center;position:relative;overflow:hidden}.book-stack{font-size:92px;filter:drop-shadow(0 15px 12px #102a4325)}.art-note{position:absolute;bottom:20px;left:20px;background:#fff;padding:13px 17px;border-radius:12px;box-shadow:0 8px 25px #102a4315;font-weight:800;color:var(--navy)}
+.checks{list-style:none;padding:0;margin:22px 0}.checks li{margin:12px 0;display:flex;gap:10px;align-items:flex-start}.checks li:before{content:"✓";flex:0 0 23px;height:23px;display:grid;place-items:center;background:#e7f7ef;color:var(--green);font-weight:900;border-radius:50%;font-size:13px}
+.soft{background:#f4f8fc}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:32px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:25px;box-shadow:0 8px 25px #102a4308}.card-icon{width:52px;height:52px;display:grid;place-items:center;background:var(--sky);border-radius:14px;font-size:25px}.card h3{color:var(--navy);margin:14px 0 5px;font-size:20px}.card p{color:var(--muted);margin:0}.classrange{display:inline-block;margin-top:15px;background:#fff5dc;color:#815a00;padding:5px 10px;border-radius:20px;font-size:12px;font-weight:900}
+.features{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:30px}.feature{padding:20px;border:1px solid var(--line);border-radius:14px}.feature b{display:block;color:var(--navy);margin:8px 0 3px}.feature span{font-size:14px;color:var(--muted)}.feature i{font-style:normal;font-size:25px}
+.director{background:linear-gradient(120deg,#102a43,#1769aa);color:#fff;border-radius:20px;padding:35px;display:flex;justify-content:space-between;align-items:center;gap:25px;margin-top:30px}.director h3{font-size:24px;margin:5px 0}.director p{color:#d9eafa;margin:0}.director-mark{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:#ffffff1c;border:1px solid #ffffff55;font-size:32px;flex:0 0 auto}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:25px;margin-top:30px}.contact-info{background:var(--navy);color:#fff;border-radius:17px;padding:27px}.contact-info h3{font-size:23px;margin:0 0 7px}.contact-info p{color:#d5e5f3}.info-line{padding:13px 0;border-top:1px solid #ffffff24}.info-line small{display:block;color:#b9d0e4}.info-line a{color:#ffda80;text-decoration:none;font-weight:700}
+form{background:#f5f9fd;border:1px solid var(--line);border-radius:17px;padding:27px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:flex;flex-direction:column;gap:6px}.field.full{grid-column:1/-1}.field label{font-size:13px;font-weight:800;color:var(--navy)}.field input,.field select,.field textarea{width:100%;border:1px solid #cfdae6;border-radius:8px;padding:11px 12px;background:#fff;color:var(--ink);outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--blue);box-shadow:0 0 0 3px #1769aa18}.field textarea{min-height:88px;resize:vertical}.form-note{font-size:12px;color:var(--muted);margin:10px 0 0}
+.faq{max-width:850px;margin:28px auto 0}.faq details{border-bottom:1px solid var(--line);padding:17px 3px}.faq summary{cursor:pointer;color:var(--navy);font-weight:800}.faq details p{color:var(--muted);margin-bottom:0}
+.cta{background:var(--sky);text-align:center}.cta h2{margin-top:0}
+footer{background:#091e30;color:#c6d7e6;padding:28px 20px}.foot{max-width:1160px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.foot b{color:#fff}.foot a{color:#ffda80;text-decoration:none}
+.float-wa{position:fixed;right:19px;bottom:19px;z-index:30;background:#16835d;color:#fff;text-decoration:none;border-radius:50px;padding:13px 17px;font-weight:900;box-shadow:0 8px 25px #0003}
+@media(max-width:850px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:18px 22px;box-shadow:0 12px 18px #102a4315;flex-direction:column;align-items:flex-start}.menu{display:block}nav.open{display:flex}.hero-inner{grid-template-columns:1fr}.hero-panel{max-width:520px}.features{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:650px){.topinner{justify-content:center}.hero{padding:55px 18px}.stats{margin:0 14px;grid-template-columns:1fr}.stat+.stat{border-left:0;border-top:1px solid var(--line)}section{padding:55px 18px}.about-grid,.contact-grid{grid-template-columns:1fr;gap:25px}.cards{grid-template-columns:1fr}.features{grid-template-columns:1fr 1fr}.director{padding:25px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.brandname{font-size:18px}.nav{padding:10px 15px}.float-wa{right:12px;bottom:12px}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="topinner"><span data-en="📍 Deepnagar, Nalanda, Bihar" data-hi="📍 दीप नगर, नालंदा, बिहार">📍 Deepnagar, Nalanda, Bihar</span><span>☎ <a href="tel:+919693390331" style="color:inherit;text-decoration:none">9693390331</a></span></div></div>
+<header><div class="nav">
+<a class="brand" href="#home"><div class="logo">RC</div><div class="brandname">RAJ CLASSES<small data-en="LEARN • GROW • SUCCEED" data-hi="सीखें • आगे बढ़ें • सफल बनें">LEARN • GROW • SUCCEED</small></div></a>
+<nav id="nav"><a href="#home" data-en="Home" data-hi="होम">Home</a><a href="#about" data-en="About Us" data-hi="हमारे बारे में">About Us</a><a href="#courses" data-en="Courses" data-hi="कोर्स">Courses</a><a href="#features" data-en="Why Raj Classes" data-hi="राज क्लासेज़ क्यों?">Why Raj Classes</a><a href="#contact" data-en="Contact" data-hi="संपर्क">Contact</a></nav>
+<div class="navright"><button class="lang" id="langBtn" type="button" aria-label="Change language">हिन्दी</button><button class="menu" id="menuBtn" aria-label="Open menu" type="button">☰</button></div>
+</div></header>
+
+<main>
+<section class="hero" id="home"><div class="hero-inner">
+<div>
+<span class="eyebrow" data-en="CBSE BOARD • CLASSES 1 TO 10" data-hi="सीबीएसई बोर्ड • कक्षा 1 से 10 तक">CBSE BOARD • CLASSES 1 TO 10</span>
+<h1 data-en="A Strong Foundation for a <span>Bright Future.</span>" data-hi="उज्ज्वल भविष्य के लिए <span>मज़बूत नींव।</span>">A Strong Foundation for a <span>Bright Future.</span></h1>
+<p data-en="Welcome to Raj Classes. We support students in understanding concepts, building confidence and developing a positive attitude towards learning." data-hi="राज क्लासेज़ में आपका स्वागत है। हम विद्यार्थियों को विषयों की बेहतर समझ, आत्मविश्वास और सीखने के प्रति सकारात्मक सोच विकसित करने में सहायता करते हैं।">Welcome to Raj Classes. We support students in understanding concepts, building confidence and developing a positive attitude towards learning.</p>
+<div class="hero-actions"><a class="btn" href="#contact" data-en="Enquire for Admission →" data-hi="प्रवेश के लिए पूछताछ करें →">Enquire for Admission →</a><a class="btn ghost" href="https://wa.me/919693390331" target="_blank" rel="noopener" data-en="WhatsApp Us" data-hi="व्हाट्सऐप करें">WhatsApp Us</a></div>
+</div>
+<aside class="hero-panel"><div class="panel-label" data-en="Welcome to Raj Classes" data-hi="राज क्लासेज़ में आपका स्वागत है">Welcome to Raj Classes</div><h2 data-en="Admissions Enquiry" data-hi="प्रवेश संबंधी जानकारी">Admissions Enquiry</h2><p data-en="Academic coaching for school students from Class 1 to Class 10." data-hi="कक्षा 1 से 10 तक के विद्यार्थियों के लिए शैक्षणिक कोचिंग।">Academic coaching for school students from Class 1 to Class 10.</p>
+<div class="panel-row"><div class="panel-icon">🎓</div><div><b data-en="CBSE Board" data-hi="सीबीएसई बोर्ड">CBSE Board</b><small data-en="Classes 1–10" data-hi="कक्षा 1–10">Classes 1–10</small></div></div>
+<div class="panel-row"><div class="panel-icon">📍</div><div><b data-en="Deepnagar, Nalanda" data-hi="दीपनगर, नालंदा">Deepnagar, Nalanda</b><small data-en="Bihar, India" data-hi="बिहार, भारत">Bihar, India</small></div></div>
+<a class="btn blue" style="width:100%;margin-top:17px" href="tel:+919693390331" data-en="Call: 9693390331" data-hi="कॉल करें: 9693390331">Call: 9693390331</a>
+</aside>
+</div></section>
+
+<div class="stats">
+<div class="stat"><strong>1–10</strong><span data-en="Classes Covered" data-hi="कक्षाएँ">Classes Covered</span></div>
+<div class="stat"><strong>CBSE</strong><span data-en="Board Focus" data-hi="बोर्ड पर विशेष ध्यान">Board Focus</span></div>
+<div class="stat"><strong data-en="Learn with Confidence" data-hi="आत्मविश्वास के साथ सीखें">Learn with Confidence</strong><span data-en="Our Learning Approach" data-hi="हमारी शिक्षण पद्धति">Our Learning Approach</span></div>
+</div>
+
+<section id="about"><div class="wrap about-grid">
+<div><div class="kicker" data-en="About Raj Classes" data-hi="राज क्लासेज़ के बारे में">About Raj Classes</div><h2 class="section-title" data-en="Education that builds understanding and confidence." data-hi="ऐसी शिक्षा जो समझ और आत्मविश्वास बढ़ाए।">Education that builds understanding and confidence.</h2>
+<p class="lead" data-en="Raj Classes is a coaching institute in Deepnagar, Nalanda, offering academic support to students of Classes 1 to 10 (CBSE Board). Our aim is to make learning clear, meaningful and engaging." data-hi="राज क्लासेज़, दीपनगर, नालंदा में स्थित एक कोचिंग संस्थान है, जहाँ सीबीएसई बोर्ड की कक्षा 1 से 10 तक के विद्यार्थियों को शैक्षणिक सहयोग दिया जाता है। हमारा उद्देश्य पढ़ाई को सरल, उपयोगी और रुचिकर बनाना है।">Raj Classes is a coaching institute in Deepnagar, Nalanda, offering academic support to students of Classes 1 to 10 (CBSE Board). Our aim is to make learning clear, meaningful and engaging.</p>
+<ul class="checks"><li data-en="Focus on clear concepts and understanding" data-hi="विषयों की स्पष्ट समझ पर ध्यान">Focus on clear concepts and understanding</li><li data-en="Learning support according to class level" data-hi="कक्षा के स्तर के अनुसार पढ़ाई में सहयोग">Learning support according to class level</li><li data-en="Encouraging discipline and regular study habits" data-hi="अनुशासन और नियमित अध्ययन की आदतों को प्रोत्साहन">Encouraging discipline and regular study habits</li></ul>
+<a class="btn blue" href="#courses" data-en="Explore Our Courses" data-hi="हमारे कोर्स देखें">Explore Our Courses</a></div>
+<div class="about-art"><div class="book-stack">📚</div><div class="art-note" data-en="Every student can learn and grow." data-hi="हर विद्यार्थी सीख सकता है और आगे बढ़ सकता है।">Every student can learn and grow.</div></div>
+</div></section>
+
+<section class="soft" id="courses"><div class="wrap">
+<div class="center"><div class="kicker" data-en="Our Courses" data-hi="हमारे कोर्स">Our Courses</div><h2 class="section-title" data-en="Learning support for Classes 1 to 10" data-hi="कक्षा 1 से 10 तक पढ़ाई में सहयोग">Learning support for Classes 1 to 10</h2><p class="lead" data-en="Age- and class-appropriate academic guidance to help students strengthen their school learning." data-hi="विद्यार्थियों की स्कूली पढ़ाई को मजबूत बनाने के लिए उनकी कक्षा और स्तर के अनुसार शैक्षणिक मार्गदर्शन।">Age- and class-appropriate academic guidance to help students strengthen their school learning.</p></div>
+<div class="cards">
+<article class="card"><div class="card-icon">🌱</div><h3 data-en="Primary Section" data-hi="प्राथमिक वर्ग">Primary Section</h3><p data-en="Build strong basics and develop good learning habits." data-hi="मज़बूत बुनियादी ज्ञान और पढ़ाई की अच्छी आदतों का विकास।">Build strong basics and develop good learning habits.</p><span class="classrange" data-en="CLASSES 1–5" data-hi="कक्षा 1–5">CLASSES 1–5</span></article>
+<article class="card"><div class="card-icon">📖</div><h3 data-en="Middle Section" data-hi="मध्य वर्ग">Middle Section</h3><p data-en="Improve subject understanding and independent learning." data-hi="विषयों की समझ और स्वयं पढ़ने की क्षमता को बेहतर बनाना।">Improve subject understanding and independent learning.</p><span class="classrange" data-en="CLASSES 6–8" data-hi="कक्षा 6–8">CLASSES 6–8</span></article>
+<article class="card"><div class="card-icon">🎯</div><h3 data-en="Secondary Section" data-hi="माध्यमिक वर्ग">Secondary Section</h3><p data-en="Focused academic preparation for important school examinations." data-hi="महत्वपूर्ण स्कूली परीक्षाओं के लिए केंद्रित शैक्षणिक तैयारी।">Focused academic preparation for important school examinations.</p><span class="classrange" data-en="CLASSES 9–10" data-hi="कक्षा 9–10">CLASSES 9–10</span></article>
+</div>
+</div></section>
+
+<section id="features"><div class="wrap">
+<div class="center"><div class="kicker" data-en="Our Approach" data-hi="हमारी शिक्षण पद्धति">Our Approach</div><h2 class="section-title" data-en="Why choose Raj Classes?" data-hi="राज क्लासेज़ क्यों चुनें?">Why choose Raj Classes?</h2><p class="lead" data-en="A supportive learning environment where students are encouraged to ask, understand and improve." data-hi="एक सहयोगी शिक्षण वातावरण, जहाँ विद्यार्थियों को सवाल पूछने, समझने और बेहतर करने के लिए प्रोत्साहित किया जाता है।">A supportive learning environment where students are encouraged to ask, understand and improve.</p></div>
+<div class="features">
+<div class="feature"><i>💡</i><b data-en="Concept Clarity" data-hi="अवधारणाओं की स्पष्टता">Concept Clarity</b><span data-en="Understand the subject step by step." data-hi="विषयों को चरणबद्ध तरीके से समझें।">Understand the subject step by step.</span></div>
+<div class="feature"><i>📝</i><b data-en="Practice & Revision" data-hi="अभ्यास और दोहराई">Practice & Revision</b><span data-en="Learn through regular practice." data-hi="नियमित अभ्यास से सीखें।">Learn through regular practice.</span></div>
+<div class="feature"><i>🙋</i><b data-en="Student Support" data-hi="विद्यार्थियों को सहयोग">Student Support</b><span data-en="Ask questions and clear doubts." data-hi="सवाल पूछें और अपनी शंकाएँ दूर करें।">Ask questions and clear doubts.</span></div>
+<div class="feature"><i>📈</i><b data-en="Steady Progress" data-hi="निरंतर प्रगति">Steady Progress</b><span data-en="Build confidence through learning." data-hi="सीखने के साथ आत्मविश्वास बढ़ाएँ।">Build confidence through learning.</span></div>
+</div>
+<div class="director"><div><div class="kicker" style="color:#ffda80" data-en="Leadership" data-hi="नेतृत्व">Leadership</div><h3 data-en="A message from the Director" data-hi="निदेशक की ओर से">A message from the Director</h3><p data-en="At Raj Classes, we believe every student deserves guidance, encouragement and the opportunity to do better." data-hi="राज क्लासेज़ में हमारा विश्वास है कि हर विद्यार्थी को सही मार्गदर्शन, प्रोत्साहन और बेहतर करने का अवसर मिलना चाहिए।">At Raj Classes, we believe every student deserves guidance, encouragement and the opportunity to do better.</p><b style="display:block;margin-top:12px">Shivam Raj</b><small data-en="Director, Raj Classes" data-hi="निदेशक, राज क्लासेज़">Director, Raj Classes</small></div><div class="director-mark">🎓</div></div>
+</div></section>
+
+<section class="cta"><div class="wrap"><h2 class="section-title" data-en="Give your learning a strong start." data-hi="अपनी पढ़ाई को दें एक मज़बूत शुरुआत।">Give your learning a strong start.</h2><p class="lead" style="margin:0 auto 20px" data-en="Contact Raj Classes for course and admission information." data-hi="कोर्स और प्रवेश की जानकारी के लिए राज क्लासेज़ से संपर्क करें।">Contact Raj Classes for course and admission information.</p><a class="btn blue" href="#contact" data-en="Contact Us" data-hi="संपर्क करें">Contact Us</a></div></section>
+
+<section id="contact"><div class="wrap">
+<div class="kicker" data-en="Contact Us" data-hi="संपर्क करें">Contact Us</div><h2 class="section-title" data-en="We would be happy to hear from you." data-hi="हमें आपसे बात करके खुशी होगी।">We would be happy to hear from you.</h2><p class="lead" data-en="Reach out for admission enquiries, course details or any other information." data-hi="प्रवेश, कोर्स की जानकारी या किसी अन्य जानकारी के लिए हमसे संपर्क करें।">Reach out for admission enquiries, course details or any other information.</p>
+<div class="contact-grid">
+<div class="contact-info"><h3>RAJ CLASSES</h3><p data-en="Learn • Grow • Succeed" data-hi="सीखें • आगे बढ़ें • सफल बनें">Learn • Grow • Succeed</p>
+<div class="info-line"><small data-en="Address" data-hi="पता">Address</small><b data-en="Deepnagar, Nalanda, Bihar, India" data-hi="दीपनगर, नालंदा, बिहार, भारत">Deepnagar, Nalanda, Bihar, India</b></div>
+<div class="info-line"><small data-en="Phone" data-hi="फोन">Phone</small><a href="tel:+919693390331">9693390331</a></div>
+<div class="info-line"><small>WhatsApp</small><a href="https://wa.me/919693390331" target="_blank" rel="noopener" data-en="Message Raj Classes" data-hi="राज क्लासेज़ को संदेश भेजें">Message Raj Classes</a></div>
+<div class="info-line"><small data-en="Director" data-hi="निदेशक">Director</small><b>Shivam Raj</b></div>
+</div>
+<form id="enquiryForm">
+<h3 style="margin:0 0 17px;color:var(--navy)" data-en="Admission Enquiry Form" data-hi="प्रवेश पूछताछ फॉर्म">Admission Enquiry Form</h3>
+<div class="form-grid">
+<div class="field"><label for="student" data-en="Student's Name" data-hi="विद्यार्थी का नाम">Student's Name</label><input id="student" required placeholder="Enter name"></div>
+<div class="field"><label for="parent" data-en="Parent / Guardian Name" data-hi="अभिभावक का नाम">Parent / Guardian Name</label><input id="parent" placeholder="Enter parent name"></div>
+<div class="field"><label for="class" data-en="Class" data-hi="कक्षा">Class</label><select id="class" required><option value="">Select class</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option><option>Class 9</option><option>Class 10</option></select></div>
+<div class="field"><label for="phone" data-en="Contact Number" data-hi="संपर्क नंबर">Contact Number</label><input id="phone" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" required placeholder="10-digit mobile number"></div>
+<div class="field full"><label for="message" data-en="Your Message (Optional)" data-hi="आपका संदेश (वैकल्पिक)">Your Message (Optional)</label><textarea id="message" placeholder="Write your enquiry..."></textarea></div>
+<div class="field full"><button class="btn blue" type="submit" data-en="Send Enquiry on WhatsApp →" data-hi="व्हाट्सऐप पर पूछताछ भेजें →">Send Enquiry on WhatsApp →</button><p class="form-note" data-en="This form opens WhatsApp with your enquiry details. It does not store information on this website." data-hi="यह फॉर्म आपकी जानकारी के साथ व्हाट्सऐप खोलेगा। यह वेबसाइट आपकी जानकारी सेव नहीं करती।">This form opens WhatsApp with your enquiry details. It does not store information on this website.</p></div>
+</div>
+</form>
+</div>
+</div></section>
+
+<section class="soft"><div class="wrap center"><div class="kicker" data-en="Frequently Asked Questions" data-hi="अक्सर पूछे जाने वाले सवाल">Frequently Asked Questions</div><h2 class="section-title" data-en="Quick answers" data-hi="कुछ ज़रूरी जवाब">Quick answers</h2>
+<div class="faq">
+<details><summary data-en="Which classes are taught at Raj Classes?" data-hi="राज क्लासेज़ में किन कक्षाओं को पढ़ाया जाता है?">Which classes are taught at Raj Classes?</summary><p data-en="Raj Classes provides coaching for Classes 1 to 10." data-hi="राज क्लासेज़ में कक्षा 1 से 10 तक की कोचिंग उपलब्ध है।">Raj Classes provides coaching for Classes 1 to 10.</p></details>
+<details><summary data-en="Which board does Raj Classes focus on?" data-hi="राज क्लासेज़ किस बोर्ड पर ध्यान देता है?">Which board does Raj Classes focus on?</summary><p data-en="The coaching is focused on the CBSE Board." data-hi="कोचिंग में सीबीएसई बोर्ड पर ध्यान दिया जाता है।">The coaching is focused on the CBSE Board.</p></details>
+<details><summary data-en="Where is Raj Classes located?" data-hi="राज क्लासेज़ कहाँ स्थित है?">Where is Raj Classes located?</summary><p data-en="Raj Classes is located in Deepnagar, Nalanda, Bihar." data-hi="राज क्लासेज़ दीपनगर, नालंदा, बिहार में स्थित है।">Raj Classes is located in Deepnagar, Nalanda, Bihar.</p></details>
+<details><summary data-en="How can I enquire about admission?" data-hi="प्रवेश के बारे में जानकारी कैसे लें?">How can I enquire about admission?</summary><p data-en="Call 9693390331 or send an enquiry through the WhatsApp form on this page." data-hi="9693390331 पर कॉल करें या इस पेज पर दिए गए व्हाट्सऐप फॉर्म से पूछताछ भेजें।">Call 9693390331 or send an enquiry through the WhatsApp form on this page.</p></details>
+</div></div></section>
+</main>
+<footer><div class="foot"><div><b>RAJ CLASSES</b><br><span data-en="Deepnagar, Nalanda, Bihar" data-hi="दीपनगर, नालंदा, बिहार">Deepnagar, Nalanda, Bihar</span></div><div>© <span id="year">2026</span> Raj Classes. <span data-en="All rights reserved." data-hi="सर्वाधिकार सुरक्षित।">All rights reserved.</span></div><div><a href="#home" data-en="Back to top ↑" data-hi="ऊपर जाएँ ↑">Back to top ↑</a></div></div></footer>
+<a class="float-wa" href="https://wa.me/919693390331?text=Hello%20Raj%20Classes%2C%20I%20want%20admission%20information." target="_blank" rel="noopener">☏ WhatsApp</a>
+
+<script>
+let currentLang='en';
+const langBtn=document.getElementById('langBtn');
+function setLanguage(lang){
+ currentLang=lang;
+ document.documentElement.lang=lang;
+ document.querySelectorAll('[data-en][data-hi]').forEach(el=>{el.innerHTML=el.dataset[lang];});
+ langBtn.textContent=lang==='en'?'हिन्दी':'English';
+}
+langBtn.addEventListener('click',()=>setLanguage(currentLang==='en'?'hi':'en'));
+document.getElementById('menuBtn').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));
+document.querySelectorAll('#nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('enquiryForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const student=document.getElementById('student').value.trim();
+ const parent=document.getElementById('parent').value.trim();
+ const cls=document.getElementById('class').value;
+ const phone=document.getElementById('phone').value.trim();
+ const msg=document.getElementById('message').value.trim();
+ const intro=currentLang==='hi'?'नमस्ते राज क्लासेज़, मुझे प्रवेश की जानकारी चाहिए।':'Hello Raj Classes, I would like admission information.';
+ const body=[intro,'Student: '+student,parent?'Parent/Guardian: '+parent:'', 'Class: '+cls,'Contact: '+phone,msg?'Message: '+msg:''].filter(Boolean).join('\n');
+ window.open('https://wa.me/919693390331?text='+encodeURIComponent(body),'_blank','noopener');
+});
+</script>
+</body>
+</html>
